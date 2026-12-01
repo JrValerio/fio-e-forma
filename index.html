@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f7f2eb">
+<meta name="description" content="Fio & Forma: site de portfólio para um estúdio de cabelo fictício em Atibaia. Corte, cor, ondas e cachos.">
+<title>Fio &amp; Forma | Estúdio de Cabelo · Projeto demo</title>
+<link rel="stylesheet" href="./style.css">
+<script src="./site.js" defer></script>
+</head>
+<body>
+<div class="demo-banner">Projeto de demonstração · Estúdio fictício em Atibaia/SP</div>
+<header class="topbar">
+<div class="topbar-inner">
+<a href="#inicio" class="brand" aria-label="Fio & Forma, voltar ao início">
+<strong>Fio &amp; Forma</strong>
+<span>Estúdio de Cabelo · Atibaia</span>
+</a>
+<nav class="nav-links" aria-label="Navegação principal">
+<a href="#servicos">Serviços</a>
+<a href="#antes-depois">Galeria</a>
+<a href="#sobre">Sobre</a>
+<a href="#visita">Visita</a>
+<button type="button" class="btn" data-open-modal>Agendar</button>
+</nav>
+</div>
+</header>
+
+<main>
+
+<section class="hero" id="inicio">
+<div class="wrap hero-grid">
+<div class="hero-media reveal">
+<img src="./assets/hero.webp" alt="Ondas em cabelo castanho sendo modeladas no salão" fetchpriority="high" width="1200" height="1500">
+<span class="hero-side">Corte · Cor · Mechas · Ondas e cachos</span>
+</div>
+<div class="reveal">
+<span class="eyebrow">Atibaia · Atendimento com hora marcada</span>
+<h1>Um corte que funciona fora do salão</h1>
+<p class="lead">Desenhamos um visual que você gosta na cadeira e consegue manter em casa, com o tempo e o produto que sua rotina aguenta.</p>
+<div class="hero-actions">
+<button type="button" class="btn btn-lg" data-open-modal>Agendar avaliação</button>
+<a href="#antes-depois" class="link-arrow">Ver resultados →</a>
+</div>
+<p class="hero-tags">Cortes, cor e mechas para cabelos lisos, ondulados, cacheados e crespos.</p>
+<p class="note">Imagens ilustrativas. O estúdio publicaria apenas fotos autorizadas de clientes.</p>
+</div>
+</div>
+</section>
+
+<section class="section services" id="servicos">
+<div class="wrap">
+<div class="section-head reveal">
+<span class="eyebrow">Serviços e preços</span>
+<h2>Cada atendimento começa com uma conversa</h2>
+<p>Valores de exemplo, apenas para demonstração. Quando o preço depende do comprimento, do volume ou do histórico de química, a avaliação define o orçamento antes de qualquer produto ir ao cabelo.</p>
+</div>
+
+<div class="service-grid">
+<article class="service-card reveal">
+<h3>Corte</h3>
+<p>Corte em camadas ou reto, pensado para o seu tipo de fio e para o tempo que você tem de manter a forma.</p>
+<div class="meta"><span>⏱ 1h · avaliação incluída</span></div>
+<div class="price-row">
+<span class="price">R$ 120</span>
+<span class="pill">Valor fixo</span>
+</div>
+</article>
+
+<article class="service-card reveal">
+<h3>Corte + ondas e cachos</h3>
+<p>Corte com finalização de ondas ou cachos naturais, com orientação para repetir em casa.</p>
+<div class="meta"><span>⏱ 1h30 · avaliação incluída</span></div>
+<div class="price-row">
+<span class="price">R$ 150</span>
+<span class="pill">Valor fixo</span>
+</div>
+</article>
+
+<article class="service-card reveal">
+<h3>Coloração</h3>
+<p>Cor de base ou retoque de raiz, com tons que conversam com a sua pele e com o estado atual do fio.</p>
+<div class="meta"><span>⏱ 2h · avaliação incluída</span></div>
+<div class="price-row">
+<span class="price-quote">Orçamento após avaliação
+<span class="tip" tabindex="0" aria-label="Por que o orçamento depende da avaliação">i<span class="tip-text">A cor depende do histórico de química, do comprimento e do tom de partida. Só depois da análise sabemos o tempo e o produto necessários.</span></span>
+</span>
+</div>
+</article>
+
+<article class="service-card reveal">
+<h3>Mechas e iluminado</h3>
+<p>Mechas em balayage ou iluminado suave, pensadas para crescer bem e sem marcar a raiz.</p>
+<div class="meta"><span>⏱ 3h · avaliação incluída</span></div>
+<div class="price-row">
+<span class="price-quote">Orçamento após avaliação
+<span class="tip" tabindex="0" aria-label="Por que o orçamento depende da avaliação">i<span class="tip-text">A quantidade de mechas e o nível de clareamento mudam o preço e a manutenção. Avaliamos isso juntas.</span></span>
+</span>
+</div>
+</article>
+
+<article class="service-card reveal">
+<h3>Tratamento de hidratação</h3>
+<p>Hidratação profunda com massagem e finalização leve, para fios ressecados ou sem brilho.</p>
+<div class="meta"><span>⏱ 45min · avaliação incluída</span></div>
+<div class="price-row">
+<span class="price">R$ 90</span>
+<span class="pill">Valor fixo</span>
+</div>
+</article>
+
+<article class="service-card reveal">
+<h3>Cronograma capilar e reconstrução</h3>
+<p>Plano de tratamentos em etapas para recuperar fios com química, calor ou quebra recorrente.</p>
+<div class="meta"><span>⏱ 1h · avaliação incluída</span></div>
+<div class="price-row">
+<span class="price-quote">Orçamento após avaliação
+<span class="tip" tabindex="0" aria-label="Por que o orçamento depende da avaliação">i<span class="tip-text">O número de etapas depende do estado do fio. Um cronograma é montado a partir da avaliação, não de uma tabela fixa.</span></span>
+</span>
+</div>
+</article>
+</div>
+
+<div class="service-note reveal">
+<p><strong>Quando a avaliação vem antes</strong></p>
+<p>Mudança grande de tom, clareamento, química feita nos últimos meses ou cabelo com muito volume ou comprimento pedem uma conversa antes do serviço. Assim o resultado combina com o seu fio e você sabe o que esperar.</p>
+</div>
+</div>
+</section>
+
+<section class="section" id="antes-depois">
+<div class="wrap">
+<div class="section-head reveal">
+<span class="eyebrow">Galeria</span>
+<h2>Cortes, cores e texturas em destaque</h2>
+<p>Referências visuais de corte, cor e finalização. As fotos são ilustrativas e não mostram transformações de clientes.</p>
+</div>
+
+<div class="filters" role="group" aria-label="Filtrar resultados por categoria">
+<button type="button" class="filter-btn" data-filter="all" aria-pressed="true" aria-label="Mostrar todos os resultados">Todos</button>
+<button type="button" class="filter-btn" data-filter="corte" aria-pressed="false" aria-label="Mostrar apenas cortes">Corte</button>
+<button type="button" class="filter-btn" data-filter="cor" aria-pressed="false" aria-label="Mostrar apenas coloração">Cor</button>
+<button type="button" class="filter-btn" data-filter="cachos" aria-pressed="false" aria-label="Mostrar apenas cachos e ondas">Cachos</button>
+</div>
+
+<p class="sr-only" id="gallery-status" role="status"></p>
+<div class="gallery" id="gallery">
+
+<figure class="g-item g-a" data-cat="corte cachos">
+  <div class="frame"><img src="./assets/gal-a.webp" alt="Cabelo castanho claro de costas, com ondas longas." width="640" height="640" loading="lazy"></div>
+  <figcaption class="g-cap">Ondas longas com movimento<span>Referência ilustrativa</span></figcaption>
+</figure>
+
+<figure class="g-item g-b" data-cat="cor">
+  <div class="frame"><img src="./assets/gal-b.webp" alt="Cabelo longo e ruivo acobreado de perfil." width="640" height="640" loading="lazy"></div>
+  <figcaption class="g-cap">Ruivo acobreado em cabelo longo<span>Referência ilustrativa</span></figcaption>
+</figure>
+
+<figure class="g-item g-c" data-cat="cachos">
+  <div class="frame"><img src="./assets/gal-c.webp" alt="Cabelo crespo escuro solto e volumoso." width="640" height="640" loading="lazy"></div>
+  <figcaption class="g-cap">Volume em cabelo crespo<span>Referência ilustrativa</span></figcaption>
+</figure>
+
+<figure class="g-item g-d" data-cat="corte">
+  <div class="frame"><img src="./assets/gal-d.webp" alt="Cabelo castanho liso na altura dos ombros, com pontas retas." width="640" height="640" loading="lazy"></div>
+  <figcaption class="g-cap">Corte médio com pontas retas<span>Referência ilustrativa</span></figcaption>
+</figure>
+
+<figure class="g-item g-e" data-cat="cor">
+  <div class="frame"><img src="./assets/gal-e.webp" alt="Cabelo castanho com reflexos claros na finalização." width="640" height="640" loading="lazy"></div>
+  <figcaption class="g-cap">Reflexos claros na finalização<span>Referência ilustrativa</span></figcaption>
+</figure>
+
+<figure class="g-item g-f" data-cat="cachos">
+  <div class="frame"><img src="./assets/gal-f.webp" alt="Cabelo castanho ondulado sendo modelado no salão." width="640" height="640" loading="lazy"></div>
+  <figcaption class="g-cap">Ondas suaves e movimento<span>Referência ilustrativa</span></figcaption>
+</figure>
+
+<figure class="g-item g-g" data-cat="corte">
+  <div class="frame"><img src="./assets/gal-g.webp" alt="Cabelo escuro preso, com franja solta." width="640" height="640" loading="lazy"></div>
+  <figcaption class="g-cap">Franja e contorno do rosto<span>Referência ilustrativa</span></figcaption>
+</figure>
+
+<figure class="g-item g-h" data-cat="cor">
+  <div class="frame"><img src="./assets/gal-h.webp" alt="Cabelo longo e ondulado tingido de lavanda." width="640" height="640" loading="lazy"></div>
+  <figcaption class="g-cap">Lavanda em cabelo longo<span>Referência ilustrativa</span></figcaption>
+</figure>
+
+<figure class="g-item g-i" data-cat="cachos corte">
+  <div class="frame"><img src="./assets/gal-i.webp" alt="Cabelo castanho longo com ondas bem definidas." width="640" height="640" loading="lazy"></div>
+  <figcaption class="g-cap">Ondas longas com definição<span>Referência ilustrativa</span></figcaption>
+</figure>
+
+</div>
+
+<p class="note gallery-note reveal">Imagens ilustrativas. O estúdio publicaria apenas fotos autorizadas de clientes.</p>
+</div>
+</section>
+
+<section class="section" id="sobre">
+<div class="wrap about-grid">
+<div class="reveal">
+<div class="portrait">
+<img src="./assets/marina.webp" alt="Retrato ilustrativo da personagem Marina Ferraz" loading="lazy">
+</div>
+</div>
+<div class="about-text reveal">
+<span class="eyebrow">Conheça a profissional</span>
+<h2>Marina Ferraz</h2>
+<p>Marina é a cabeleireira fictícia deste projeto de portfólio. O atendimento ideal começa entendendo a rotina e respeitando a textura do fio.</p>
+<div class="tags">
+<span class="pill">Corte a seco</span>
+<span class="pill">Cachos e ondas</span>
+<span class="pill">Coloração</span>
+<span class="pill">Mechas</span>
+<span class="pill">Recuperação de química</span>
+</div>
+<h3 class="serif" style="font-size:1.4rem;margin:0 0 18px;">Como funciona a consulta</h3>
+<div class="steps">
+<div class="step">
+<div class="step-num">1</div>
+<div>
+<h3>Conversa sobre rotina e histórico</h3>
+<p>Entendemos quanto tempo você tem por dia, o que já foi feito no cabelo e o que não funcionou antes.</p>
+</div>
+</div>
+<div class="step">
+<div class="step-num">2</div>
+<div>
+<h3>Análise do fio e do comprimento</h3>
+<p>Olhamos porosidade, elasticidade e padrão de cacho antes de sugerir qualquer técnica.</p>
+</div>
+</div>
+<div class="step">
+<div class="step-num">3</div>
+<div>
+<h3>Plano de manutenção para casa</h3>
+<p>Você sai com um roteiro simples de cuidados, frequência de retoque e produtos com função definida.</p>
+</div>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<section class="section" id="visita" style="padding-top: 40px;">
+<div class="wrap">
+<div class="section-head reveal">
+<span class="eyebrow">Visita e agendamento</span>
+<h2>Venha conhecer o estúdio</h2>
+<p>Os dados abaixo são de demonstração.</p>
+</div>
+<div class="visit-grid">
+<div class="visit-card reveal">
+<h3>Endereço</h3>
+<p>Rua José Lucas Alvim, 210 — Centro, Atibaia/SP</p>
+<p class="note" style="margin-top:0">Dados fictícios, apenas para demonstração.</p>
+<h3 style="margin-top:28px;font-size:1.25rem;">Horários</h3>
+<table class="hours">
+<tbody>
+<tr><td>Terça a sexta</td><td>9h – 19h</td></tr>
+<tr><td>Sábado</td><td>8h – 17h</td></tr>
+<tr class="closed"><td>Domingo</td><td>Fechado</td></tr>
+<tr class="closed"><td>Segunda</td><td>Fechado</td></tr>
+</tbody>
+</table>
+</div>
+<div class="visit-card reveal">
+<h3>Antes da primeira visita</h3>
+<p>Algumas coisas ajudam a consulta a render mais.</p>
+<ul class="visit-list">
+<li>Chegue com o cabelo seco e sem produto.</li>
+<li>Traga referências de cortes e cores que você gosta.</li>
+<li>Conte o histórico de química dos últimos 12 meses.</li>
+<li>Reserve mais tempo na primeira vez, para a avaliação completa.</li>
+</ul>
+</div>
+</div>
+
+<div class="cta-band reveal">
+<h2>Pronta para uma avaliação?</h2>
+<p>Conte o que você quer mudar e a gente combina o melhor horário.</p>
+<button type="button" class="btn btn-lg" data-open-modal>Agendar avaliação no WhatsApp</button>
+</div>
+</div>
+</section>
+
+</main>
+
+<footer class="footer">
+<div class="wrap">
+<div class="footer-grid">
+<div>
+<strong class="serif" style="font-size:1.3rem;font-weight:500;">Fio &amp; Forma</strong>
+<p class="note" style="margin-top:8px;">Estúdio de Cabelo · Atibaia/SP</p>
+</div>
+<div>
+<h4>Navegação</h4>
+<ul>
+<li><a href="#servicos">Serviços</a></li>
+<li><a href="#antes-depois">Galeria</a></li>
+<li><a href="#sobre">Sobre</a></li>
+<li><a href="#visita">Visita</a></li>
+</ul>
+</div>
+<div>
+<h4>Contato</h4>
+<ul>
+<li><button type="button" class="footer-book" data-open-modal>Simular avaliação</button></li>
+<li><a href="#visita">Horários</a></li>
+</ul>
+</div>
+</div>
+<div class="footer-bottom">
+<span>Site de demonstração. Nenhum agendamento real é feito por aqui.</span>
+<span>Criado como projeto de portfólio</span>
+</div>
+</div>
+</footer>
+
+<div class="mobile-cta" id="mobileCta">
+<button type="button" class="btn btn-lg" data-open-modal>Agendar avaliação</button>
+</div>
+
+<div class="modal-overlay" id="modalOverlay">
+<div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" id="modal">
+<div class="modal-head">
+<div class="avatar" aria-hidden="true">F&amp;F</div>
+<div>
+<strong>Fio &amp; Forma</strong>
+<span>Estúdio de Cabelo · Atibaia</span>
+</div>
+<button type="button" class="modal-close" id="modalX" aria-label="Fechar janela">×</button>
+</div>
+<div class="modal-body">
+<h2 class="modal-title" id="modalTitle">Conversa de demonstração</h2>
+<div class="bubble">Oi! Quero agendar uma avaliação. Como funciona?</div>
+<div class="composer">
+<input type="text" disabled aria-label="Campo de mensagem desabilitado nesta demonstração" value="Digite sua mensagem…">
+</div>
+</div>
+<div class="modal-foot">
+<p class="demo-note">Este é um projeto de demonstração. O WhatsApp não será aberto e nenhuma mensagem será enviada.</p>
+<button type="button" class="btn btn-outline" id="modalClose">Fechar</button>
+</div>
+</div>
+</div>
+</body>
+</html>
